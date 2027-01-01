@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopKart - Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Top Navbar -->
+    <header class="navbar">
+        <div class="logo">ShopKart</div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search for products...">
+            <button type="button">Search</button>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#electronics">Electronics</a>
+            <a href="#fashion">Fashion</a>
+            <a href="#appliances">Appliances</a>
+            <a href="#footer">Login</a>
+            <a href="#footer">Cart</a>
+        </nav>
+    </header>
+
+    <!-- Simple Category Links Bar -->
+    <div class="categories">
+        <a href="#electronics">Mobiles</a>
+        <a href="#electronics">Laptops</a>
+        <a href="#fashion">Shirts</a>
+        <a href="#fashion">Shoes</a>
+        <a href="#fashion">Bags</a>
+        <a href="#appliances">TV &amp; Home</a>
+    </div>
+
+    <!-- Main Page Content -->
+    <main class="container">
+
+        <!-- Simple Sale Banner -->
+        <section class="banner">
+            <h1>Big Saving Days</h1>
+            <p>Up to 60% off on Electronics, Fashion and Home Appliances</p>
+            <a href="#electronics" class="btn">Shop Now</a>
+        </section>
+
+        <!-- Electronics Section -->
+        <section class="section" id="electronics">
+            <h2>Best of Electronics</h2>
+
+            <div class="product-row">
+                <div class="card">
+                    <img src="images/headphones.svg" alt="Headphones">
+                    <h3>Wireless Headphones</h3>
+                    <p class="price">₹1,499 <del>₹3,990</del></p>
+                    <button type="button">Add to Cart</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/smartwatch.svg" alt="Smart Watch">
+                    <h3>Smart Watch</h3>
+                    <p class="price">₹1,999 <del>₹4,999</del></p>
+                    <button type="button">Add to Cart</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/phone.svg" alt="Smartphone">
+                    <h3>5G Smartphone</h3>
+                    <p class="price">₹14,999 <del>₹19,999</del></p>
+                    <button type="button">Add to Cart</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/laptop.svg" alt="Laptop">
+                    <h3>Student Laptop</h3>
+                    <p class="price">₹42,990 <del>₹58,000</del></p>
+                    <button type="button">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fashion Section -->
+        <section class="section" id="fashion">
+            <h2>Fashion Deals</h2>
+
+            <div class="product-row">
+                <div class="card">
+                    <img src="images/shirt.svg" alt="Casual Shirt">
+                    <h3>Cotton Casual Shirt</h3>
+                    <p class="price">₹599 <del>₹1,499</del></p>
+                    <button type="button">Add to Cart</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/shoes.svg" alt="Running Shoes">
+                    <h3>Running Shoes</h3>
+                    <p class="price">₹1,299 <del>₹2,999</del></p>
+                    <button type="button">Add to Cart</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/backpack.svg" alt="Backpack">
+                    <h3>College Backpack</h3>
+                    <p class="price">₹799 <del>₹1,899</del></p>
+                    <button type="button">Add to Cart</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/jacket.svg" alt="Denim Jacket">
+                    <h3>Denim Jacket</h3>
+                    <p class="price">₹1,499 <del>₹3,299</del></p>
+                    <button type="button">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appliances Section -->
+        <section class="section" id="appliances">
+            <h2>Home Appliances</h2>
+
+            <div class="product-row">
+                <div class="card">
+                    <img src="images/mixer.svg" alt="Mixer Grinder">
+                    <h3>Mixer Grinder</h3>
+                    <p class="price">₹2,499 <del>₹4,599</del></p>
+                    <button type="button">Add to Cart</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/tv.svg" alt="LED TV">
+                    <h3>LED Smart TV</h3>
+                    <p class="price">₹21,999 <del>₹34,990</del></p>
+                    <button type="button">Add to Cart</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/kettle.svg" alt="Electric Kettle">
+                    <h3>Electric Kettle</h3>
+                    <p class="price">₹699 <del>₹1,295</del></p>
+                    <button type="button">Add to Cart</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/lamp.svg" alt="Study Table Lamp">
+                    <h3>Study Table Lamp</h3>
+                    <p class="price">₹499 <del>₹999</del></p>
+                    <button type="button">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Simple Footer -->
+    <footer class="footer" id="footer">
+        <div class="footer-row">
+            <div>
+                <h4>About</h4>
+                <p>About Us</p>
+                <p>Contact Us</p>
+            </div>
+            <div>
+                <h4>Help</h4>
+                <p>Payments</p>
+                <p>Shipping</p>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>Email: shopkart@example.com</p>
+                <p>Phone: 1800-000-0000</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 ShopKart - HTML &amp; CSS Mini Project</p>
+    </footer>
+
+</body>
+</html>

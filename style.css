@@ -1,0 +1,240 @@
+/* Basic CSS for ShopKart (Static HTML & CSS Project) */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f6;
+    color: #222222;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #2874f0;
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.search-box {
+    display: flex;
+}
+
+.search-box input {
+    padding: 8px 12px;
+    width: 260px;
+    border: none;
+    border-radius: 3px 0 0 3px;
+    outline: none;
+}
+
+.search-box button {
+    padding: 8px 14px;
+    background-color: #ffe500;
+    border: none;
+    border-radius: 0 3px 3px 0;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 15px;
+}
+
+/* Category bar */
+.categories {
+    background-color: white;
+    border-bottom: 1px solid #dddddd;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+    padding: 12px;
+    text-align: center;
+}
+
+.categories a {
+    color: #222222;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Main container */
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 20px auto;
+}
+
+/* Banner */
+.banner {
+    background-color: #2874f0;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.banner h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.banner p {
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #fb641b;
+    color: white;
+    text-decoration: none;
+    padding: 10px 22px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+/* Product sections */
+.section {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    margin-bottom: 22px;
+}
+
+.section h2 {
+    font-size: 20px;
+    color: #1f2937;
+    border-bottom: 2px solid #2874f0;
+    padding-bottom: 8px;
+    margin-bottom: 18px;
+}
+
+.product-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.card {
+    width: 23%;
+    min-width: 200px;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+    padding: 14px;
+    text-align: center;
+    background-color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #111111;
+    margin-bottom: 12px;
+}
+
+.price del {
+    color: #777777;
+    font-size: 13px;
+    font-weight: normal;
+    margin-left: 5px;
+}
+
+.card button {
+    background-color: #ff9f00;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 9px 14px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+}
+
+/* Footer */
+.footer {
+    background-color: #172337;
+    color: white;
+    padding: 25px 20px 15px;
+    margin-top: 25px;
+}
+
+.footer-row {
+    width: 92%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #444444;
+}
+
+.footer h4 {
+    margin-bottom: 8px;
+    color: #cccccc;
+}
+
+.footer p {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 13px;
+    color: #cccccc;
+}
+
+/* Simple mobile view */
+@media (max-width: 800px) {
+    .card {
+        width: 47%;
+    }
+}
+
+@media (max-width: 550px) {
+    .card {
+        width: 100%;
+    }
+
+    .search-box input {
+        width: 170px;
+    }
+}
